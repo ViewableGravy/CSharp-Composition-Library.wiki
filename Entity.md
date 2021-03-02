@@ -41,7 +41,7 @@ if(Player.ContainsComponent<Hunger>())
 {
     Console.Log(Player.GetComponent<Hunger>().GetSatiation());
 }
-``
+```
   The function "GetSatiation" on the component "Hunger" returns a string indicating the internal state of the Hunger component
 
 ### 5. T GetComponent<T>()
