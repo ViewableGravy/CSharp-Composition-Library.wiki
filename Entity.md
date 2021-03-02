@@ -1,6 +1,6 @@
 # Overview:
 
-The Entity class is one of the three main concepts within this library### ##  and allows the adding and usage of components within the application.
+The Entity class is one of the three main concepts within this library and allows the adding and usage of components within the application.
 
 The Instantiated Entity object is able to add, retrieve and remove Components as the software requires allowing for much greater freedom in terms of what objects within the application can do.
 
