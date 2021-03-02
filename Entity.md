@@ -44,17 +44,17 @@ if(Player.ContainsComponent<Hunger>())
 ```
   The function "GetSatiation" on the component "Hunger" returns a string indicating the internal state of the Hunger component
 
-### 5. T GetComponent<T>()
+### 5. T GetComponent\<T\>()
   As demonstrated in the previous example, allows an application to retrieve a reference to a specific component to use and modify.
 
-### 6. IEnumerable<string> GetComponentNames()
+### 6. IEnumerable\<string\> GetComponentNames()
   This is subject to change from string to Type although it allows you to retrieve a list of components within an entity. This can be useful when trying to determine how another component should interact with this one.
 
 **Example:**
   Presume, after querying the world, we have an Entity that we want to determine what information/interactions to give the player
 ```cs
 var interactionType = relaventEntity.GetComponentNames();
-if (interactionType.Contains("WorldDisplayName") {
+if (interactionType.Contains("WorldDisplayName")) {
     var worldDisplayItem = Burger.GetComponent<WorldDisplayName>().GetWorldDisplayInformation();
     Player.GetComponent<DisplayInformation>().UpdateDisplayInformation(worldDisplayItem);
 } 
