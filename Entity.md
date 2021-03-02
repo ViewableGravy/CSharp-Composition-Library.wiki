@@ -57,31 +57,48 @@ public CustomExampleEntity(ComponentFactory componentFactory) : base(componentFa
   exampleEntity.RemoveComponent<Name>();
 ```
 
-# ToFinish/Update
-### 4. bool ContainsComponent\<T\>()
-  This function should be used to confirm that an Entity has a component. It returns true if the component exists within the Entity and is one of the core features to ensure that you don't try to access a component that doesn't exist
+## ContainsComponent\<T\>() : Bool
+### Overview
+  This function should be used to confirm that an Entity has a component. It returns true if the component exists within the Entity and is one of the core features to ensure that you don't try to access a component that doesn't exist which would cause an Exception
 
-**Example:**
+### Parameters
+  * **T**: Represents the component you wish to query the Entity for
+
+### Example:
 ```cs
 if(Player.ContainsComponent<Hunger>()) 
 {
     Console.Log(Player.GetComponent<Hunger>().GetSatiation());
 }
 ```
-  The function "GetSatiation" on the component "Hunger" returns a string indicating the internal state of the Hunger component
 
-### 5. T GetComponent\<T\>()
-  As demonstrated in the previous example, allows an application to retrieve a reference to a specific component to use and modify.
+##GetComponent\<T\>() : T
+### Overview
+  The GetComponent function allows an application to retrieve a reference to a Component within an Entity, therefore allowing interactions with the entity. While the GetComponent function can be called with no checks, in an actual application it is good practice to first ensure that the component exists since your IDE will not be able to advise you as to whether it exists within the Entity at any given time.
 
-### 6. IEnumerable\<string\> GetComponentNames()
-  This is subject to change from string to Type although it allows you to retrieve a list of components within an entity. This can be useful when trying to determine how another component should interact with this one.
+### Parameters
+  * **T**: The type of the component you wish to retrieve
 
-**Example:**
+### Example:
+```cs
+  Console.Log(Player.GetComponent<Hunger>().GetSatiation());
+```
+
+## 6. GetComponentNames() : IEnumerable\<string\>
+### Overview
+  The GetComponentNames function returns an IEnumerable of type string, allowing the application to get a list of components contained within an entity. This is useful for when you are interacting with an entity that you are unsure of it's components, perhaps due to it being casted to another type or because it is from another application. 
+
+It is possible that this will be updated to be an IEnumerable\<Type\> in the future to avoid the use of strings as much as possible but for now this is the implementation.
+
+### Parameters
+  * Null
+
+### Example:
   Presume, after querying the world, we have an Entity that we want to determine what information/interactions to give the player
 ```cs
 var interactionType = relaventEntity.GetComponentNames();
 if (interactionType.Contains("WorldDisplayName")) {
-    var worldDisplayItem = Burger.GetComponent<WorldDisplayName>().GetWorldDisplayInformation();
+    var worldDisplayItem = relaventEntity.GetComponent<WorldDisplayName>().GetWorldDisplayInformation();
     Player.GetComponent<DisplayInformation>().UpdateDisplayInformation(worldDisplayItem);
 } 
 else if (...)
