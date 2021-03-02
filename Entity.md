@@ -1,23 +1,39 @@
 # Overview:
 
-The Entity class is one of the three main concepts within this library and allows the adding and usage of components within the application.
+The Entity class is one of the main concepts within this library and allows for the usage of your implementing components within an object.
 
-The Instantiated Entity object is able to add, retrieve and remove Components as the software requires allowing for much greater freedom in terms of what objects within the application can do.
+Custom "Entities" within the application should extend this class if they wish to utilise a Composition programming paradigm and properly utilise custom components implementing the IComponent interface or extending the abstract class: Component
+
+The Instantiated Entity Object is able to add, retrieve, query and remove Components along with several other features as the software requires, allowing for freedom to modify and interact with objects dynamically during runtime in order to fit the needs of the application better. 
 
 The Entity class contains 6 public methods and 1 constructor that can be used to interact with the entities components
 
-### 1. void AddComponent\<T\>(params)
-  This method allows for components to be added to the Entity where T is the Components Name and params is the components constructor parameters. This means that you can add custom components that have any number of parameters and still add them conveniently to the Entity. It is recommended for now that you call this method in your Entities constructor although it is not strictly necessary
+# Constructor
+## Entity(ComponentFactory _componentFactory)
+  The Entity takes a reference to the [ComponentFactory] that allows for the creation of your custom components.
 
-**Example:**
+# Methods
+## AddComponent\<T\>(params object[] parameters) : void
+### Overview
+  The AddComponent method allows for Components to be added to an Entity during runtime. This class is often used to add components during the Entity constructor to ensure that an object has all the relevant components when it is created. The Second method mentioned in this documentation (AddComponents) is an extension of this method that allows multiple components to be added at once.
+  
+### Parameters
+  * **T**: Represent the desired component to be added to the Entity  
+  * **params**: The constructor parameters for creating the component described by **T**
+
+### Example:
 ```cs
   Entity exampleEntity = new Entity(componentFactory).AddComponent<Name>("ViewableGravy");
 ```
 
-### 2. void AddComponents(ComponentParameterList\<IComponent\> components)
-  AddComponents functions identically to AddComponent except with a slightly modified syntax and allows an ComponentParameterList of IComponents
+## AddComponents(ComponentParameterList\<IComponent\> components) : void
+### Overview
+  AddComponents utilises the [ComponentParameterList] to add multiple components at once to the Entity. This is nice for consistent and aesthetic code although it is never necessary to use AddComponents over AddComponent if you do not wish. This function is likely to be used when initially creating the Entity and require many components to be added, while the AddComponent function is better used during the application to add individual components
 
-**Example:**
+### Parameters
+  * **components**: represents a custom collection (ComponentParameterList) that allows for the use of the collection initialiser syntax
+
+### Example:
 ```cs
 public CustomExampleEntity(ComponentFactory componentFactory) : base(componentFactory)
 {
@@ -29,9 +45,19 @@ public CustomExampleEntity(ComponentFactory componentFactory) : base(componentFa
 }
 ```
 
-### 3. void RemoveComponent\<T\>()
-  This functions the same as AddComponent excepts it removes an existing element.
+## RemoveComponent\<T\>() : void
+### Overview
+  This method is called the same way as AddComponent although it will remove a component from the current Entity. this can be used during runtime to dynamically add or remove functionality to an Entity.
 
+### Parameters
+  * **T**: Represent the desired component to be added to the Entity
+
+### Example:
+```cs
+  exampleEntity.RemoveComponent<Name>();
+```
+
+# ToFinish/Update
 ### 4. bool ContainsComponent\<T\>()
   This function should be used to confirm that an Entity has a component. It returns true if the component exists within the Entity and is one of the core features to ensure that you don't try to access a component that doesn't exist
 
