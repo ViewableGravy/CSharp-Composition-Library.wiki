@@ -5,7 +5,7 @@
       <li>Sub-page two</li>
     </ul>
   </li>
-  <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Component#overview">Components</a>
+  <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Component">Components</a>
     
   </li>
   <li>Entity
