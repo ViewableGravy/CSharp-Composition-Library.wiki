@@ -1,8 +1,9 @@
 <ul>
-  <li>Library Overview
+  <li>Components
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Component Overview</li>
+      <li>IComponent</li>
+      <li>Component</li>
     </ul>
   </li>
   <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Component">Components</a></li>
