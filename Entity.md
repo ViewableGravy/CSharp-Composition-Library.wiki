@@ -10,7 +10,7 @@ The Entity class contains 6 public methods and 1 constructor that can be used to
 
 # Constructor
 ## Entity(ComponentFactory _componentFactory)
-  The Entity takes a reference to the [ComponentFactory] that allows for the creation of your custom components.
+  The Entity takes a reference to the [ComponentFactory] that allows for the creation of your custom components. This ComponentFactory is passed into the constructor as a reference. Often there is one component factory for the solution, in this case it may make sense to pass in the reference from the constructor of the extending class but if there are multiple factories then it would make sense to pass it in from elsewhere in the code
 
 # Methods
 ## AddComponent\<T\>(params object[] parameters) : void
@@ -72,7 +72,7 @@ if(Player.ContainsComponent<Hunger>())
 }
 ```
 
-##GetComponent\<T\>() : T
+## GetComponent\<T\>() : T
 ### Overview
   The GetComponent function allows an application to retrieve a reference to a Component within an Entity, therefore allowing interactions with the entity. While the GetComponent function can be called with no checks, in an actual application it is good practice to first ensure that the component exists since your IDE will not be able to advise you as to whether it exists within the Entity at any given time.
 
