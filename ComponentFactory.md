@@ -7,7 +7,7 @@
   Takes the assemblies that contain the components you have created and wish to use, it will include all the components that do not include the [exclude] tag and are inheriting from either IComponent or Component
 
 ### Parameters
-  assemblies: A reference to the assembly/ies with your components
+  * **assemblies:** A reference to the assembly/ies with your components
 
 ### Example
 ```cs
@@ -20,7 +20,7 @@
   Takes a list of component types and adds them to the list of create-able components. Note: Ignores the [Exclude] Attribute by design
 
 ### Parameters
-  iComponents: A list of components that you wish to be createable
+  * **iComponents:** A list of components that you wish to be createable
 
 ### Example
 ```cs
