@@ -8,4 +8,4 @@ There are two main types of components, firstly the type that does not require a
 
 Components are created by a ComponentFactory object and should only be stores inside of an entity. Although this does not specifically have to happen, It would not make sense to store them anywhere else. 
 
-The [Entity] Class provides several public methods for adding, removing and interacting with components. 
+The [Entity](https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Entity) Class provides several public methods for adding, removing and interacting with components. 
