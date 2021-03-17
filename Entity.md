@@ -1,4 +1,4 @@
-# Overview:
+# Overview
 
 The Entity class is one of the main concepts within this library and allows for the usage of your implementing components within an object.
 
