@@ -31,6 +31,6 @@
       typeof(EmptyBucket)
   });
 
-  Entity bucket = new Entity();
+  Entity bucket = new Entity(componentFactory);
   bucket.AddComponent<EmptyBucket>();
 ```
