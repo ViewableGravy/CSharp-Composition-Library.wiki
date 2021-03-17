@@ -1,7 +1,7 @@
 <ul>
   <li>Components
     <ul>
-      <li>Component Overview</li>
+      <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Components-Overview">Component Overview</a></li>
       <li>IComponent</li>
       <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Component">Component</a></li>
     </ul>
