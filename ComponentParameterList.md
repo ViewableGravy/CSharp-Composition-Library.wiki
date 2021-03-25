@@ -4,6 +4,6 @@
   The ComponentParameterList is very similar to a list but is specifically designed to take ComponentParameters and has certain functionality to work well with this framework. By behaving similarly to a list, this class allows you to inline add multiple parameters allowing for shorter more concise adding of components that is quite readable
 
 # Methods
-## Add<U>(ComponentParameters<U> incoming)
+## Add\<U\>(ComponentParameters\<U\> incoming)
 ### Parameters
- * **incoming**: A ComponentParameters<IComponent> containing the information for constructing the component
+ * **incoming**: A ComponentParameters\<IComponent\> containing the information for constructing the component
