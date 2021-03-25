@@ -71,7 +71,7 @@ At a certain point it is likely that one component may have a dependency on anot
 ```
 
 # Attributes
-## ManuallyAddDependencies
+## [ManuallyAddDependencies]
 ### Overview
   The ManuallyAddDependencies attribute stops entities from automatically adding this classes dependencies to themselves, this can be useful if you want full manual control over what is being added to an entity or if the dependencies may change during runtime but after this is added to the entity. 
 
