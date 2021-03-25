@@ -3,6 +3,7 @@
     <ul>
       <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/IComponent">IComponent</a></li>
       <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Component">Component</a></li>
+      <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Relational-Components">Relational-Components</a></li>
     </ul>
   </li>
   <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Entity">Entity</a></li>
