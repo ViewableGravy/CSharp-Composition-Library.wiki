@@ -1,5 +1,5 @@
 ## Overview
-  The IComponent Interface is one of the two primary components in this library
+  The IComponent Interface is one of the three primary components in this library
 
 The IComponent Interface should be inherited by components that do not require a reference to their owning Entity. For use cases where you do not require interactions with other components It is recommended to implement this interface since it will still allow objects to be utilised inside an Entity. 
 
