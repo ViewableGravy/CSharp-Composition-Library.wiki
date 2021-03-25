@@ -8,7 +8,7 @@
   </li>
   <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Entity">Entity</a></li>
   <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ComponentFactory">Component Factory</a></li>
-  <li><a href="#">Attributes Overview</a>
+  <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Attributes">Attributes Overview</a>
     <ul>  
       <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ManuallyAddDependenciesAttribute">ManuallyAddDependencies</li>
     </ul>
