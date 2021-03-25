@@ -6,8 +6,13 @@
       <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Relational-Components">Relational-Components</a></li>
     </ul>
   </li>
-  <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Entity">Entity</a></li>
+  <li><a href="#">ComponentParameterList</a>
+    <ul>
+      <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ComponentParameters">ComponentParameter</a></li>
+    </ul>
+  </li>
   <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ComponentFactory">Component Factory</a></li>
+  <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Entity">Entity</a></li>
   <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Attributes">Attributes Overview</a>
     <ul>  
       <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ManuallyAddDependenciesAttribute">ManuallyAddDependencies</a></li>
