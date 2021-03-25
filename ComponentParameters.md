@@ -4,7 +4,7 @@
   The constructor for this container has two forms depending on whether it needs to be called dynamically or statically. Both simply allow for the storage of the Component type and its constructors parameters.
 
 # Constructor
-## ComponentParameters<T>(params object[] _parameters)
+## ComponentParameters\<T\>(params object[] _parameters)
 ### Parameters
  *  **T**: The type of the component you wish to add
  *  **_parameters**: the constructor arguments for the component
