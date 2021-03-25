@@ -6,7 +6,7 @@
       <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Relational-Components">Relational-Components</a></li>
     </ul>
   </li>
-  <li><a href="#">ComponentParameterList</a>
+  <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ComponentParameterList">ComponentParameterList</a>
     <ul>
       <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ComponentParameters">ComponentParameter</a></li>
     </ul>
