@@ -10,7 +10,8 @@
   <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ComponentFactory">Component Factory</a></li>
   <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/Attributes">Attributes Overview</a>
     <ul>  
-      <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ManuallyAddDependenciesAttribute">ManuallyAddDependencies</li>
+      <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ManuallyAddDependenciesAttribute">ManuallyAddDependencies</a></li>
+      <li><a href="https://github.com/ViewableGravy/CSharp-Composition-Library/wiki/ExcludeAttribute">Exclude</a></li>
     </ul>
   </li>
 </ul>
